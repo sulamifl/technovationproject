@@ -3,9 +3,9 @@
 @theme {
     --color-safety-DEFAULT: #E53935;
     --color-safety-red: #E53935;
-    --color-safety-dark: #111111;
-    --color-safety-gray: #555555;
-    --color-safety-light: #F7F7F7;
-    --color-safety-white: #FFFFFF;
+    --color-safety-dark: #FFFFFF;
+    --color-safety-gray: #A3A3A3;
+    --color-safety-light: #111111;
+    --color-safety-white: #000000;
     --font-sans: "Inter", sans-serif;
 }

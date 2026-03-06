@@ -14,10 +14,10 @@
         </div>
         
         <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
-          <button class="bg-safety-red text-safety-white px-8 py-4 rounded-xl font-semibold text-lg hover:bg-red-700 transition-all duration-300 ease-in-out hover:scale-[1.02] focus:outline-none focus:ring-4 focus:ring-red-200">
+          <button class="bg-safety-red text-white px-8 py-4 rounded-xl font-semibold text-lg hover:bg-red-600 transition-all duration-300 ease-in-out hover:scale-[1.02] hover:shadow-[0_0_20px_rgba(229,57,53,0.4)] focus:outline-none focus:ring-4 focus:ring-red-900">
             Get the app
           </button>
-          <button class="bg-safety-white text-safety-dark border border-gray-200 px-8 py-4 rounded-xl font-semibold text-lg hover:bg-gray-50 transition-all duration-300 ease-in-out hover:scale-[1.02] focus:outline-none focus:ring-4 focus:ring-gray-100">
+          <button class="bg-transparent text-white border border-neutral-700 px-8 py-4 rounded-xl font-semibold text-lg hover:bg-neutral-900 hover:border-neutral-500 transition-all duration-300 ease-in-out hover:scale-[1.02] focus:outline-none focus:ring-4 focus:ring-neutral-800">
             How it works
           </button>
         </div>
@@ -25,8 +25,8 @@
 
       <!-- Visual Representation -->
       <div class="flex justify-center md:justify-end">
-        <div class="relative w-64 h-64 md:w-80 md:h-80 bg-safety-white rounded-full flex items-center justify-center shadow-lg border border-gray-100">
-          <div class="absolute inset-4 bg-red-50 rounded-full flex items-center justify-center">
+        <div class="relative w-64 h-64 md:w-80 md:h-80 bg-safety-white rounded-full flex items-center justify-center shadow-lg border border-neutral-800">
+          <div class="absolute inset-4 bg-red-950/30 rounded-full flex items-center justify-center">
             <button class="w-32 h-32 md:w-40 md:h-40 bg-safety-red text-safety-white rounded-full flex items-center justify-center text-3xl md:text-4xl font-bold tracking-widest shadow-md hover:scale-110 transition-all duration-500 ease-in-out">
               SOS
             </button>

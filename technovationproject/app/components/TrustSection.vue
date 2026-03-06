@@ -1,5 +1,5 @@
 <template>
-  <section class="py-24 bg-safety-white px-6 border-b border-t border-gray-100">
+  <section class="py-24 bg-safety-light px-6 border-b border-t border-neutral-800">
     <div class="max-w-4xl mx-auto text-center">
       <h2 class="text-3xl font-bold text-safety-dark mb-12">Built on Trust & Safety</h2>
       
