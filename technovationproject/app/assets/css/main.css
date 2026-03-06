@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@theme {
+    --color-safety-DEFAULT: #E53935;
+    --color-safety-red: #E53935;
+    --color-safety-dark: #111111;
+    --color-safety-gray: #555555;
+    --color-safety-light: #F7F7F7;
+    --color-safety-white: #FFFFFF;
+    --font-sans: "Inter", sans-serif;
+}
