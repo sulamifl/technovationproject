@@ -1,11 +1,11 @@
 <template>
-  <section class="py-24 bg-safety-light px-6 border-b border-t border-neutral-800">
+  <section ref="sectionRef" class="py-24 bg-safety-light px-6 border-b border-t border-neutral-800 overflow-hidden">
     <div class="max-w-4xl mx-auto text-center">
-      <h2 class="text-3xl font-bold text-safety-dark mb-12">Built on Trust & Safety</h2>
+      <h2 class="animate-fade opacity-0 text-3xl font-bold text-safety-dark mb-12">Built on Trust & Safety</h2>
       
       <div class="grid grid-cols-2 lg:grid-cols-4 gap-8 text-left">
         
-        <div class="space-y-3">
+        <div class="animate-fade opacity-0 space-y-3">
           <div class="text-safety-dark font-semibold text-lg border-l-2 border-safety-red pl-3">
             Full Privacy
           </div>
@@ -14,7 +14,7 @@
           </p>
         </div>
 
-        <div class="space-y-3">
+        <div class="animate-fade opacity-0 space-y-3">
           <div class="text-safety-dark font-semibold text-lg border-l-2 border-safety-red pl-3">
             Protected Alerts
           </div>
@@ -23,7 +23,7 @@
           </p>
         </div>
 
-        <div class="space-y-3">
+        <div class="animate-fade opacity-0 space-y-3">
           <div class="text-safety-dark font-semibold text-lg border-l-2 border-safety-red pl-3">
             You Decide
           </div>
@@ -32,7 +32,7 @@
           </p>
         </div>
 
-        <div class="space-y-3">
+        <div class="animate-fade opacity-0 space-y-3">
           <div class="text-safety-dark font-semibold text-lg border-l-2 border-safety-red pl-3">
             Verified Trust
           </div>
@@ -47,4 +47,28 @@
 </template>
 
 <script setup>
+import { ref, onMounted } from 'vue'
+import gsap from 'gsap'
+import { ScrollTrigger } from 'gsap/ScrollTrigger'
+
+const sectionRef = ref(null)
+
+onMounted(() => {
+  gsap.registerPlugin(ScrollTrigger)
+  const elements = sectionRef.value.querySelectorAll('.animate-fade')
+  gsap.fromTo(elements, 
+    { opacity: 0, y: 40 },
+    {
+      opacity: 1,
+      y: 0,
+      duration: 0.8,
+      stagger: 0.15,
+      ease: "power2.out",
+      scrollTrigger: {
+        trigger: sectionRef.value,
+        start: "top 85%",
+      }
+    }
+  )
+})
 </script>
